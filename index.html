@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>History</title>
+	<link rel="stylesheet" href="fontawesome/css/all.min.css"> <!-- https://fontawesome.com/ -->
+	<link href="https://fonts.googleapis.com/css2?family=Source+Sans+Pro&display=swap" rel="stylesheet"> <!-- https://fonts.google.com/ -->
+	<link href="css/magnific-popup.min.css" rel="stylesheet">
+    <link href="css/tooplate-style.css" rel="stylesheet">
+</head>
+<body>
+	<div class="tm-container-fluid">
+		<section class="tm-site-header tm-flex-center tm-mb-50 tm-bgcolor-1 tm-border-rounded">
+			<i class="fas fa-heart fa-3x"></i>
+			<h1>Echa Polio</h1>
+		</section>
+
+		<section class="tm-about tm-mb-80 tm-p-50 tm-bgcolor-2 tm-border-rounded">
+			<div class="tm-about-header tm-flex-center">
+				<i class="fas fa-heart fa-3x"></i>
+				<h2>About Echa	</h2>
+			</div>
+			<div class="tm-about-text">
+				<p class="tm-mb-40">Haiiii echa makasih banget ya udah mau ngajarin roblooxx, maen robloxxx makin hidup tambah berwarna jadi seru dikit walaupun ngeselinn wkwkk</p>
+				<p class="tm-mb-0">makasih juga mau nemenin mau ajak mabar dibantuin buat ngejualin tp belom ada hasilnya gpp tapi jadi seneng gtu ya kan, jadi punya warna baru di kehidupan kalo kamu ada apa apa jangan sungkan untuk cerita ya ke aku, aku juga gtu nnt kalo ada apa apa cerita ke kamu biar sama sama terbukaaa btw seru jg ya walaupun baru kenal wkwkw</p>
+			</div>
+		</section>
+
+		<div class="tm-gallery-section tm-mb-80">
+			<ul class="filters-button-group tm-mb-40">
+				<li><a href="#" data-filter=".city">City</a></li>
+				<li><a href="#" data-filter=".nature">Nature</a></li>
+				<li><a href="#" data-filter=".portraits">Portraits</a></li>
+				<li><a href="#" class="active" data-filter="*">Show All</a></li>
+			</ul>
+			<div class="tm-gallery">				
+				<div class="tm-gallery-item city portraits">
+		            <a href="img/loopy001.jpg">
+		            	<img src="img/loopy001.jpg" alt="City Scape" class="img-fluid" />
+		            </a>
+		        </div>
+				<div class="tm-gallery-item portraits">
+		            <a href="img/loopy002.jpg">
+		            	<img src="img/loopy002.jpg" alt="Beautiful Lady" class="img-fluid" />
+		            </a>
+		        </div>
+				<div class="tm-gallery-item city">
+		            <a href="img/loopy003.jpg">
+		            	<img src="img/loopy003.jpg" alt="City over cloud" class="img-fluid" />
+		            </a>
+		        </div>
+		        <div class="tm-gallery-item nature">
+		            <a href="img/loopy004.jpg">
+		            	<img src="img/loopy004.jpg" alt="Autumn Forest" class="img-fluid" />
+		            </a>
+		        </div>
+				<div class="tm-gallery-item city">
+		            <a href="img/cinnamorol001.jpg">
+		            	<img src="img/cinnamorol001.jpg" alt="Skyscrapers Reflected" class="img-fluid" />
+		            </a>
+		        </div>
+				<div class="tm-gallery-item city">
+		            <a href="img/cinnamorol002.jpg">
+		            	<img src="img/cinnamorol002.jpg" alt="City Night" class="img-fluid" />
+		            </a>
+		        </div>
+		        <div class="tm-gallery-item nature portraits">
+		            <a href="img/cinnamorol003.png">
+		            	<img src="img/cinnamorol003.png" alt="Gallery item" class="img-fluid" />
+		            </a>
+		        </div>
+				<div class="tm-gallery-item nature">
+		            <a href="img/cinnamorol004.jpg">
+		            	<img src="img/cinnamorol004.jpg" alt="Gallery item" class="img-fluid" />
+		            </a>
+		        </div>
+				<div class="tm-gallery-item nature">
+		            <a href="img/1234.jpeg">
+		            	<img src="img/1234.jpeg" alt="Gallery item" class="img-fluid" />
+		            </a>
+		        </div>
+		        <div class="tm-gallery-item nature portraits">
+		            <a href="img/12345.jpeg">
+		            	<img src="img/12345.jpeg" alt="Gallery item" class="img-fluid" />
+		            </a>
+		        </div>
+				<div class="tm-gallery-item nature">
+		            <a href="img/123456.jpeg">
+		            	<img src="img/123456.jpeg" alt="Gallery item" class="img-fluid" />
+		            </a>
+		        </div>
+				<div class="tm-gallery-item portraits">
+		            <a href="img/1234567.jpeg">
+		            	<img src="img/1234567.jpeg" alt="Gallery item" class="img-fluid" />
+		            </a>
+		        </div>
+			</div>			
+		</div>
+		<footer class="tm-footer">
+			Copyright 2025 Rafi Ganteng - Design:
+		</footer>
+	</div>
+
+	<script src="js/jquery.min.js"></script>
+	<script src="js/imagesloaded.pkgd.min.js"></script>
+	<script src="js/isotope.pkgd.min.js"></script>
+	<script src="js/jquery.magnific-popup.min.js"></script>
+	<script>
+		$(function(){
+		  	// Init the image gallery
+		  	var $gallery = $(".tm-gallery").isotope({
+		    	itemSelector: ".tm-gallery-item",
+		    	layoutMode: "fitRows"
+		  	});
+		  
+		  	// Layout Isotope after each image loads
+		  	$gallery.imagesLoaded().progress(function() {
+		    	$gallery.isotope("layout");
+		  	});
+
+		  	$(".filters-button-group").on("click", "a", function(e) {
+		  		e.preventDefault();
+			    var filterValue = $(this).attr("data-filter");
+			    $gallery.isotope({ filter: filterValue });
+			    $('.filters-button-group a').removeClass('active');
+			    $(this).addClass('active');
+			});
+
+		  	// Magnific Pop up
+		  	$('.tm-gallery').magnificPopup({
+		  		delegate: 'a',
+			  	type: 'image',
+				  gallery: { enabled: true }
+			});
+		});
+	</script>
+</body>
+</html>
